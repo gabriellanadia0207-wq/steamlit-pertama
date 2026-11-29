@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "pyenv3129_1/etc"
+		},
+		{
+			"path": "pyenv3129_1/Include"
+		},
+		{
+			"path": "pyenv3129_1/Lib"
+		},
+		{
+			"path": "pyenv3129_1/Scripts"
+		},
+		{
+			"path": "pyenv3129_1/share"
+		}
+	]
+}
